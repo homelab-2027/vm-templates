@@ -1,4 +1,4 @@
-IMAGE_NAME = "generic/debian12"       # Image to use
+IMAGE_NAME = "generic/debian12"     # Image to use
 MEM = 1024                          # Amount of RAM
 CPU = 1                             # Number of processors
 SLAVE_NBR = 2                       # Number of slaves node
