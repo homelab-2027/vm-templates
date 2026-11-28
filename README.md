@@ -1,5 +1,7 @@
 # VM-templates
 
+> HCP is being deprecated so the Vagrantfiles of this repo won't work anymore as there were using this hosting platform for the boxes.
+
 This repo is used to store vagrantfiles with images from [vagrant public registry](https://portal.cloud.hashicorp.com/vagrant/discover)
 
 ## Prerequisites
